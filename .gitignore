@@ -1,0 +1,6 @@
+.DS_Store
+.clasp.json
+.clasprc.json
+*.csv
+*.xlsx
+.env
